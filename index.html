@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spinogrzVPN | Private</title>
+    <style>
+        /* Дизайн в стиле хакерского привата */
+        body { background-color: #050505; color: #00ff41; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background: #0f0f0f; border: 1px solid #1a1a1a; padding: 3rem; border-radius: 15px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.5); border-top: 3px solid #00ff41; max-width: 400px; }
+        h1 { letter-spacing: 4px; margin-bottom: 0.5rem; font-size: 1.8rem; }
+        .status-bar { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 2rem; font-size: 0.8rem; color: #888; }
+        .dot { height: 8px; width: 8px; background-color: #00ff41; border-radius: 50%; display: inline-block; box-shadow: 0 0 8px #00ff41; animation: blink 2s infinite; }
+        @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0.3; } 100% { opacity: 1; } }
+        .info-text { font-size: 0.9rem; color: #ccc; line-height: 1.6; margin-bottom: 2rem; }
+        .btn { background: #00ff41; color: #000; border: none; padding: 12px 25px; border-radius: 5px; font-weight: bold; cursor: pointer; transition: 0.3s; width: 100%; text-transform: uppercase; }
+        .btn:hover { background: #00cc33; transform: translateY(-2px); }
+        .footer { margin-top: 1.5rem; font-size: 0.7rem; color: #444; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>spinogrzVPN</h1>
+    <div class="status-bar">
+        <span class="dot"></span> СЕРВЕРЫ ОНЛАЙН (FAST PING)
+    </div>
+    
+    <p class="info-text">
+        Это приватный узел доступа. <br>
+        Используйте кнопку ниже, чтобы получить код подписки для вашего приложения.
+    </p>
+
+    <button class="btn" onclick="copyConfig()">Получить код доступа</button>
+
+    <div class="footer">v1.0.4 | encrypted access only</div>
+</div>
+
+<script>
+    // Твой конфиг уже внутри кода в формате Base64
+    const vpnConfig = "dmxlc3M6Ly9jMDkwMDZmYy1mODBmLTQ2MTktYjY3MC1mMDdmMmNlNWEyYzhANzcuMjIxLjE1Ni4xODY6NjIwODA/c2VjdXJpdHk9cmVhbGl0eSZ0eXBlPXRjcCZoZWFkZXJUeXBlPSZmbG93PXh0bHMtcnByeC12aXNpb24mcGF0aD0maG9zdD0mc25pPXd3dy5taWNyb3NvZnQuY29tJmZwPWNocm9tZSZwYms9QnFxRzNTMUNPWjhlU3F0S3BBSTV5Yk5ZWlo4TTZ1U3RUN1dPSFJxUngxOCZzaWQ9ZjhhN2NlMWFlMDZhYjU4NCNzcGlub2dyelZQTiAlRjAlOUYlODclQTklRjAlOUYlODclQUEgREUg8J9fkgp2bGVzczovL2MwOTAwNmZjLWY4MGYtNDYxOS1iNjcwLWYwN2YyY2U1YTJjOEAxMzguMTI0LjU1LjEyOjYyMDgwP3NlY3VyaXR5PXJlYWxpdHkmdHlwZT10Y3AmaGVhZGVyVHlwZT0mZmxvdz14dGxzLXJwcngtdmlzaW9uJnBhdGg9Jmhvc3Q9JnNuaT13d3cubWljcm9zb2Z0LmNvbSZmcD1jaHJvbWUmcGJrPUJxcUczUzFDT1o4ZVNxdEtwQUk1eWJOWVpaOE02dVN0VDdXT0hScVJ4MTgmc2lkPWY4YTdjZTFhZTA2YWI1ODQjc3Bpbm9ncnpWUE4gJUYwJTlGJTg3JUIzJUYwJTlGJTg3JUIxIE5MIPCfn5IKdmxlc3M6Ly9jMDkwMDZmYy1mODBmLTQ2MTktYjY3MC1mMDdmMmNlNWEyYzhAMTkzLjM1LjE3LjE2NDo2MjA4MD9zZWN1cml0eT1yZWFsaXR5JnR5cGU9dGNwJmhlYWRlclR5cGU9JmZsb3c9eHRscy1ycHJ4LXZpc2lvbiZwYXRoPSZob3N0PSZzbmk9d3d3Lm1pY3Jvc29mdC5jb20mZnA9Y2hyb21lJnBiaz1CcXFHM1MxQ09aOGVTcXRLcEFJNXliTllaWjhNNnVTdFQ3V09IU mansionUngxOCZzaWQ9ZjhhN2NlMWFlMDZhYjU4NCNzcGlub2dyelZQTiAlRjAlOUYlODclQUIlRjAlOUYlODclQUUgRkkg8J9fkgp2bGVzczovL2MwOTAwNmZjLWY4MGYtNDYxOS1iNjcwLWYwN2YyY2U1YTJjOEA4Ny4xMjEuMTA1LjE1Mjo2MjA4MD9zZWN1cml0eT1yZWFsaXR5JnR5cGU9dGNwJmhlYWRlclR5cGU9JmZsb3c9eHRscy1ycHJ4LXZpc2lvbiZwYXRoPSZob3N0PSZzbmk9d3d3Lm1pY3Jvc29mdC5jb20mZnA9Y2hyb21lJnBiaz1CcXFHM1MxQ09aOGVTcXRLcEFJNXliTllaWjhNNnVTdFQ3V09IU mansionUngxOCZzaWQ9ZjhhN2NlMWFlMDZhYjU4NCNzcGlub2dyelZQTiAlRjAlOUYlODclQjglRjAlOUYlODclQUEgU0Ug8J9fkgp2bGVzczovL2MwOTAwNmZjLWY4MGYtNDYxOS1iNjcwLWYwN2YyY2U1YTJjOEAxOTQuMTE2LjIzNi44NTo2MjA4MD9zZWN1cml0eT1yZWFsaXR5JnR5cGU9dGNwJmhlYWRlclR5cGU9JmZsb3c9eHRscy1ycHJ4LXZpc2lvbiZwYXRoPSZob3N0PSZzbmk9d3d3Lm1pY3Jvc29mdC5jb20mZnA9Y2hyb21lJnBiaz1CcXFHM1MxQ09aOGVTcXRLcEFJNXliTllaWjhNNnVTdFQ3V09IU mansionUngxOCZzaWQ9ZjhhN2NlMWFlMDZhYjU4NCNzcGlub2dyelZQTiAlRjAlOUYlODclQjklRjAlOUYlODclQjcgVFIg8J9fkg==";
+
+    function copyConfig() {
+        navigator.clipboard.writeText(vpnConfig).then(() => {
+            alert("Код скопирован! Вставьте его в v2rayNG или Hiddify как новую подписку.");
+        });
+    }
+</script>
+
+</body>
+</html>
